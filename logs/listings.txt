@@ -1,2 +1,2 @@
-43201: 103 for sale, 540 for rent (Realtor.com)
-43201: facing direction estimated for 102 of 103 homes
+43201: could not estimate facing directions: Expecting value: line 1 column 1 (char 0)
+43201: 102 for sale, 541 for rent (Realtor.com)
