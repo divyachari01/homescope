@@ -1,2 +1,2 @@
-43201: could not estimate facing directions: 504 Server Error: Gateway Time-out for url: https://overpass.private.coffee/api/interpreter
-43201: 86 for sale, 540 for rent (Realtor.com)
+43201: 86 for sale, 539 for rent (Realtor.com)
+43201: facing direction estimated for 86 of 86 homes
