@@ -1,15 +1,26 @@
 National series
   downloaded pmms
 Zillow
+  downloaded zhvi_all
+  downloaded zhvi_sfr
+  downloaded zhvi_condo
+  downloaded zhvi_bottom
+  downloaded zhvi_top
+  downloaded zori
+  downloaded zhvf
 FHFA
 Census
   ACS 2025 not available: HTTP 404, reply: '<!doctype html><html lang="en"><head><title>HTTP Status 404 ? Not Found</title><style type="text/css">
+  downloaded ACS 2024
+  downloaded ACS 2014
 Crime and elections
+  downloaded chr
   crime measure used: Homicides raw value
   WARNING: elections download failed: Expecting value: line 1 column 1 (char 0)
   elections from the GitHub backup
 Computing indicators
 Extra data
+  downloaded ACS 2024
   WARNING: skipping nri: 403 Client Error: Forbidden for url: https://www.fema.gov:443/emergency-managers/practitioners/resilience-analysis-and-planning-tool
   WARNING: skipping redfin: 403 Client Error: Forbidden for url: https://redfin-public-data.s3.us-west-2.amazonaws.com/redfin_market_tracker/zip_code_market_tracker.tsv000.gz
   downloaded fed
@@ -18,6 +29,19 @@ Extra data
   district progress scores: 13622
   schools: 102178 in directory
 Population and building growth
+  downloaded ACS 2012
+  downloaded ACS 2013
+  downloaded ACS 2014
+  downloaded ACS 2015
+  downloaded ACS 2016
+  downloaded ACS 2017
+  downloaded ACS 2018
+  downloaded ACS 2019
+  downloaded ACS 2020
+  downloaded ACS 2021
+  downloaded ACS 2022
+  downloaded ACS 2023
+  downloaded ACS 2024
   permits: US total 1,431,616 units in 2025 (expect ~1.4M)
   growth for 33971 zips; permits loaded
 Forecast model
